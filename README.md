@@ -13,7 +13,8 @@ Event: Starfield Labs × BAND Dark Factory Hackathon, deadline
 
 - `FACTORY.md` — factory design, seats, protocol, evidence rules
 - `mandates/` — four generic seat mandates (Harness + Model declared)
-- `room.json` — BAND room export (see note below)
+- `room.json` — unedited BAND console export of the full formal room
+  transcript (downloaded by the account holder)
 - `usage.json` — model usage / cost record
 - `stage-1/` … `stage-4/` — one complete buildable service folder per stage,
   each with `Dockerfile` + `RUN.md`
@@ -62,8 +63,7 @@ Service code itself is the factory's, unedited.
 - Seats frequently claimed PASS without evidence; every stage above was
   credited only on operator-reproduced build/probe output. The room log
   records the failures as well as the passes.
-- `room.json`: the unedited BAND console export must be downloaded from
-  the BAND console by the account holder and dropped in before final
-  submission; the placeholder in this repo marks that step and
-  `evidence/ROOM-LOG.md` is the operator's contemporaneous log.
+- `room.json` is the unedited BAND console export of the formal room,
+  downloaded by the account holder; `evidence/ROOM-LOG.md` is the
+  operator's contemporaneous log.
 - In-memory state only; no persistence across restarts.

@@ -38,5 +38,5 @@ Tiny tasks + one seat at a time + operator probes made it converge.
 
 ## 8. Honest limits
 In-memory state; shared local model = serial handovers;
-room.json console export to be dropped in by account holder.
+room.json is the unedited BAND console export of the formal room.
 Repo: stage-1…4 each Dockerfile + RUN.md — build and probe it yourself.

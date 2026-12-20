@@ -6,6 +6,16 @@ model, which built **Exposure** — a Go backend tracking fleet software
 deployments, security advisories and daily patch exposure — in four stages.
 
 Team: Emberfall Factory (solo, david wen / @aBigDavid).
+**Watch the factory run (20s, real BAND screenshots): https://youtu.be/BsHGPNLj-vA**
+
+## Where the evidence is (scoring map)
+
+| Criterion | Evidence in this repo |
+|---|---|
+| Factory design | `FACTORY.md` + `mandates/` (4 seats, harness/model declared) |
+| Exposure service | `stage-1/` … `stage-4/`, each buildable, Dockerfile + RUN.md |
+| Agent teamwork | `room.json` (unedited full transcript) + `evidence/ROOM-LOG.md` |
+| App quality | Stage-4 probe below: raw status codes + bodies, reproduced by operator |
 Event: Starfield Labs × BAND Dark Factory Hackathon, deadline
 2026-12-22 01:00 Beijing.
 
